@@ -1,0 +1,15 @@
+The base class for all clients.
+
+**extends** [EventEmitter](https://nodejs.org/dist/latest/docs/api/events.html#events_class_eventemitter)
+
+
+## Properties
+### .options
+The options the client was instantiated with
+**Type: [ClientOptions](#)**
+
+## Methods
+
+### .destroy()
+Destroys all assets used by the base client.
+**Returns: [void](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)**
