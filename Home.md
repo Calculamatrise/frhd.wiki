@@ -30,14 +30,14 @@ import { Client } from 'frhd';
 const client = new Client();
 
 client.on('ready', () => {
-	console.log(`Logged in as ${client.user.username}!`);
+    console.log(`Logged in as ${client.user.username}!`);
 });
 
 client.on('trackCommentMention', data => {
-	const comment = data.comment;
-	if (comment.message.startsWith('ping')) {
-		comment.reply('pong');
-	}
+    const comment = data.comment;
+    if (comment.message.startsWith('ping')) {
+        comment.reply('pong');
+    }
 });
 
 client.login(TOKEN);
