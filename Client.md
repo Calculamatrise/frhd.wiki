@@ -5,6 +5,7 @@ The main hub for interacting with the Free Rider HD API, and the starting point 
 ## Properties
 ### .user
 User that the client is logged in as
+
 **Type: ?[User](https://github.com/Calculamatrise/frhd/wiki/User)**
 
 ## Methods
