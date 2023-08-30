@@ -1,4 +1,4 @@
-# About
+## About
 
 frhd is a powerful [Node.js](https://nodejs.org) module that allows you to easily interact with the Free Rider HD API.
 
@@ -7,7 +7,7 @@ frhd is a powerful [Node.js](https://nodejs.org) module that allows you to easil
 * Performant
 * 99.99% coverage of the Free Rider HD API
 
-# Installation
+## Installation
 
 **Node.js 18.0.0 or newer is required.**
 
@@ -15,7 +15,7 @@ frhd is a powerful [Node.js](https://nodejs.org) module that allows you to easil
 npm install frhd
 ```
 
-# Example usage
+## Example usage
 
 Install frhd:
 ```
