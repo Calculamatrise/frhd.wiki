@@ -7,7 +7,7 @@ The base class for all clients.
 ### .options
 The options the client was instantiated with
 
-**Type: [ClientOptions](#)**
+**Type: [ClientOptions](https://github.com/Calculamatrise/frhd/wiki/ClientOptions)**
 
 ## Methods
 
