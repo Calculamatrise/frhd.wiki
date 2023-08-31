@@ -46,21 +46,6 @@ Vertical alignment of text
 
 **Type: [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)**
 
-### .physics
-Returns all physics lines
-
-**Returns: [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)**
-
-### .scenery
-Returns all scenery lines
-
-**Returns: [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)**
-
-### .powerups
-Returns all powerups
-
-**Returns: [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)**
-
 ### .code
 Deprecated. Use **[.toString()](#toString)**
 
