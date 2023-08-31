@@ -6,12 +6,12 @@ The main hub for interacting with the Free Rider HD API, and the starting point 
 ### .cosmetics
 Manage all cosmetics
 
-**Type: ?[CosmeticManager](https://github.com/Calculamatrise/frhd/wiki/CosmeticManager)**
+**Type: [CosmeticManager](https://github.com/Calculamatrise/frhd/wiki/CosmeticManager)**
 
 ### .tracks
 Search for, cache, and perform actions on tracks
 
-**Type: ?[TrackManager](https://github.com/Calculamatrise/frhd/wiki/TrackManager)**
+**Type: [TrackManager](https://github.com/Calculamatrise/frhd/wiki/TrackManager)**
 
 ### .user
 User that the client is logged in as
@@ -21,7 +21,7 @@ User that the client is logged in as
 ### .users
 Search for, cache, and perform actions on users
 
-**Type: ?[UserManager](https://github.com/Calculamatrise/frhd/wiki/UserManager)**
+**Type: [UserManager](https://github.com/Calculamatrise/frhd/wiki/UserManager)**
 
 ## Methods
 ### .communitySignup(username, email, [callback])
