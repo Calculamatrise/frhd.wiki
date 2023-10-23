@@ -14,7 +14,7 @@ The options the client was instantiated with
 ### .destroy()
 Destroys all assets used by the base client.
 
-### .login()
+### .login(asr: string | { username: string, password: string })
 Logs into the application through the client.
 
 **Returns: [void](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)**
