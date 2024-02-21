@@ -16,7 +16,7 @@ Search for, cache, and perform actions on tracks
 ### .user
 User that the client is logged in as
 
-**Type: ?[User](https://github.com/Calculamatrise/frhd/wiki/User)**
+**Type: ?[ClientUser](https://github.com/Calculamatrise/frhd/wiki/ClientUser)**
 
 ### .users
 Search for, cache, and perform actions on users
